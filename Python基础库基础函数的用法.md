@@ -7,4 +7,3 @@
 ## uniform（x，y）：返回x到y之间一个随机的浮点数
 ## sample（list，number）：在list中返回number个数量
 
-# math
