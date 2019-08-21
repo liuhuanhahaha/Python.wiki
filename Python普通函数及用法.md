@@ -83,3 +83,32 @@
 16. s.union(t)s|t:返回一个新集合，其中包含集合s所有数据项以及在t中而不在s中的数据项
 
 17. s.update(t)s|=t:将集合t中，每个，s中不包含的数据项添加到集合s中
+
+### 字典方法
+
+1. d.clear():移除dict中所有的项
+
+2. d.copy()：返回dict d的浅拷贝
+
+3. d.fromkeys(s,y):返回一个dict，该字典的键为序列s中的项，值为
+None或v
+
+4. d.get(k):返回字典k关联的值，如果不在就返回None
+
+5. d.get(k,v):返回字典k关联的值，如果不在就返回v
+
+6. d.items():返回dict d中所有键值对的视图
+
+7. d.keys():返回dict d中所有键的视图
+
+8. d.pop(k):返回k在dict中关联的项，并删除键为k的项，若果k不在d中产生Keyerror异常
+
+9. d.pop(k,v):返回k在dict中关联的项，并删除键为k的项，若果k不在d中就返回v
+
+10. d.popitem():返回并移除d中如人意的一个键值对，如果d为空就返回KeyError
+
+11. d.setdefault(k,v):返回k关联的值，若果k不在d中就插入一个键为k的新项，值为v（没给定v就返回None）
+
+12. d.updeate(a):将a中不存在于字典d的键值对添加到d中，同时存在于a,d中的键，使用a中对应的值替换d中值（a可以使字典，也可以是序列或参数）
+
+13. d.valuse():返回d中所有值的视图
