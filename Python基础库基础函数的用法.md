@@ -103,40 +103,40 @@
 
 9. str.replace(old, new[, max])：Python replace() 方法把字符串中的 old（旧字符串） 替换成 new(新字符串)，如果指定第三个参数max，则替换不超过 max 次。
 
-10. capitalze()：把第一个字符大写
+10. str.capitalze():返回字符串副本，首字母大写
 
-11. title()：把每一单词的首字母都大写
+11. str.title()：把每一单词的首字母都大写
 
-12. swapcase()：大小写转换
+12. str.swapcase()：将str中的大写字母变成小写，小写字母变成大写
 
+13. str.startswith(x,start,end)：str是以x开头则返回True
 
-13. startswith()：判断目标是否以指定元素开头
+14. str.endswith(x,start,end)：str是以x结尾则返回True
 
-14. endswith()：判断目标是否以指定元素结尾
+15. str.lower():将str中的字符全部转化为小写
 
-15. lower()：目标全部以小写输出
+16. str.upper()：将str中的字符全部转化为大写
 
-16. upper()：目标全部以大写输出
+17. str.isupper()：所有可大写的字符全是大写则返回True
 
-17. isupper()：判断指定元素是不是大写
+18. str.islower()：所有可小写的字符全是小写则返回True
 
-18. islower()：判断指定元素是不是小写
+19. str.ljust(width,"ch")：左对齐，返回长度为width的字符串，ch为补齐字符
 
-19. ljust()：左对齐，width为改变后的字符长度，不足的在右侧补空格，
-fall_char是改变补得是什么字符
+20. str.rjust(width,"ch")：右对齐，返回长度为width的字符串，ch为补齐字符
 
-20. rjust()：右对齐，width为改变后的字符长度，不足的在左侧补空格，fall_char是改变补得是什么字符
+21. str.center(width,"ch")：居中，返回长度为width的字符串，ch为补齐字符
 
-21. center()：居中，width为改变后的字符长度，不足的在两侧补空格，fall_char是改变补得是什么字符
+22. str.zfill(w)：返回str的副本，如果比w短，就在开始处添加0使其长度为w
 
-22. zfill()：右对齐补0
+23. str.strip(chars)：将开始处和结尾处的空白字符进行删除（lstrip:仅删除开始处空白，rstrip：仅删除结尾处的空白）
 
-23. strip():去除两端的空字符
+24. str.partition(ch)：返回包含三个字符串的元组（str在ch的最左边之前的部分，ch,str在ch之后的部分，如果ch不在str中则返回s和两个空字符串）
 
-24. partition():以传入内容分割三部分，和split（）类似，但是不会删除传入元素
+25. str.isalpha（）:若str均为字母构成则返回True
 
-25. isalpha（）:判断指定元素是不是都有字母组成
+26. str.isdigit（）:若str均为字母构成则返回True
 
-26. isdigit（）:判断指定元素是不是都有数字组成
+27. str.isspace（）:若str非空且均为空格构成则返回True
 
-27. isspace（）:判断指定目标是不是空格
+28. str.printable()：如果str非空，其中每个字符都是可打印的，不包括换行，就返回true
