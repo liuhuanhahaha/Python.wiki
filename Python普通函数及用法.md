@@ -14,5 +14,72 @@
 
 7.round（x，n）：将浮点数x四舍五入到n位小数
 
+8.bin(i):返回整数i的二进制表示的字符串
 
-排序：list.sort(seq)/sorted(seq),加reverse=True为降序
+9.hex（i）：返回i的十六进制表示的字符串
+
+10.int(x):将对象x转换为整数，失败返回异常，浮点数截去小数部分
+
+11.oct（i）：返回i的八进制标识的字符串
+
+12.int（s，base）：将字符串转化为整数，失败时产生异常。如果给定了基参数，那么应该为2到36号
+
+13.conjugate（）方法用于改变虚数部分的符号。例如：z.conjugate()->-89.5-2.125j
+### 列表方法
+
+1. l.append(x)：将数据项x追加到列表l的尾部
+
+2. l.count(x)：返回数据项x在列表了l中出现的次数
+
+3. l.extend(m):将序列m的项追加到l的结尾处
+
+4. l.index(x):返回数据项在列表中最左边出现的索引位置，否则会产生ValueError
+
+5. l.insert(i,x):在索引位置int i处将数据项x插入列表l
+
+6. l.pop():返回并移除list l最右边的数据项
+
+7. l.pop(i):返回并移除索引位置i处的数据项
+
+8. l.remove(x):从列表中移除最左边出现的x数据项，如果找不到x就产生ValueError异常
+
+9. l.reverse():对列表l进行反转
+
+10. l.sort(...):对列表进行排序，与内置sorted（）函数一样 
+    list.sort(seq)/sorted(seq),加reverse=True为降序
+
+### 集合方法
+
+1. s.add(x):将数据项添加到集合s中(前提是集合中尚未包含x)
+
+2. s.clear():移除集合s中的所有数据项
+
+3. s.copy():返回集合的浅拷贝
+
+4. s.different(t)s-t：返回一个新集合，包含在s中而不在t中的数据项
+
+5. s.different_update(t)s-=t：移除每一个在t中而不在s中的数据项
+
+6. s.discard(x):如果数据x在集合s中就删除该数据项
+
+7. s.intersection(t)s&t:返回一个新集合，包含同时在t中也在s中的数据项
+
+8. s.intersection_update(t)s&=t:集合s包含自身与集合t的交集
+
+9. s.isdisjoint(t):如果s中没有和t中相同的项就返回true
+
+10. s.issubset(t)s<=t:如果集合s是t集合的真子集，就返回true
+
+11. s.issuperset(t)s>=t:如果集合t是集合s的真子集就返回true
+
+12. s.pop():返回并移除集合s中的一个随机项，如果s时空机就产生KeyError异常
+
+13. s.remove(x):从集合s中移除数据项x，如果s中不包含x就产生KeyError
+
+14. s.symmetric_different(t)s^t:返回一个新集合，包含s和t中的每个数据项，但不包含同时在s和t中的数据项
+
+15. s.symmetric_different(t)s^=t:使得集合s只包含自身和集合t的对称差
+
+16. s.union(t)s|t:返回一个新集合，其中包含集合s所有数据项以及在t中而不在s中的数据项
+
+17. s.update(t)s|=t:将集合t中，每个，s中不包含的数据项添加到集合s中
