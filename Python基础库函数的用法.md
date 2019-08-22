@@ -42,7 +42,7 @@
 
 11.turtle.pencolor(color):color可以是颜色字符串“color”，也可以是rgb/RGB色彩体系
 
-### math module
+## math module
 
 1.math.acos(x):弧度x的反余弦
 
