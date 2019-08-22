@@ -19,29 +19,38 @@
 ### 初始化：
 1.turtle.setup(width,height,startx,starty)：设置窗体的大小和位置，若无后面两个参数，默认在桌面的中心
 
+2.turtle.color(color1,color2):同时分别设置画笔颜色(color1)和填充颜色(color2)
+
 ### 行进：
-2.turtle.goto(x,y):（绝对坐标）指从当前点指向括号内的坐标
+3.turtle.goto(x,y):（绝对坐标）指从当前点指向括号内的坐标
 
-3.turtle.fd(s):（相对坐标）指沿着海龟的正方向前进s的距离
+4.turtle.fd(s),turtle.forward(s):（相对坐标）指沿着海龟的正方向前进s的距离
 
-4.turtle.bk(s):（相对坐标）指沿着海龟的反方向前进s的距离
+5.turtle.bk(s),turtle.backward(s):（相对坐标）指沿着海龟的反方向前进s的距离
 
 ### 旋转：
-5.turtle.circle(r,angle):（相对坐标）指沿着海龟左侧r处某点以r为半径逆时针旋转angle度
+6.turtle.circle(r,angle,edge):（相对坐标）指沿着海龟左侧r处某点以r为半径旋转angle度，r为负值则在右侧某点，沿海龟正方向，含第三个参数时，作r的内切正edge边形
 
-6.turtle.seth(angle):（绝对度数）逆时针改变海龟的正方向
+7.turtle.seth(angle):（绝对度数）逆时针改变海龟的正方向
 
-7.turtle.left(angle),turtle.right(angle):（相对度数，海龟度数），向海龟的left或者right旋转angle度
+8.turtle.left(angle),turtle.right(angle):（相对度数，海龟度数），向海龟的left或者right旋转angle度
 
 ### 画笔控制：
-8.turtle.penup():将画笔抬起，行进不留痕迹
+9.turtle.penup():将画笔抬起，行进不留痕迹
 
-9.turtle.pendown():将画笔落下，行进留下痕迹
+10.turtle.pendown():将画笔落下，行进留下痕迹
 
-10.turtle.pensize(width):定义或改变画笔宽度
+11.turtle.pensize(width):定义或改变画笔宽度
 
-11.turtle.pencolor(color):color可以是颜色字符串“color”，也可以是rgb/RGB色彩体系
+12.turtle.pencolor(color):color可以是颜色字符串“color”，也可以是rgb/RGB色彩体系
 
+### 色彩填充：
+13.turtle.fillcolor(color):绘制出的图形填充颜色
+
+14.turtle.begin_fill(),turtle.end_fill():开始，结束填充颜色
+
+### 控制命令：
+15:
 ## math module
 
 1.math.acos(x):弧度x的反余弦
