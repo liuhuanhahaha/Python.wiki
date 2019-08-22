@@ -44,13 +44,26 @@
 
 12.turtle.pencolor(color):color可以是颜色字符串“color”，也可以是rgb/RGB色彩体系
 
-### 色彩填充：
-13.turtle.fillcolor(color):绘制出的图形填充颜色
+13.turtle.write(s,[,font=("font-name",font_size,"font_type")]):s是文本内容，font是可选参数，分别为name,size,type
 
-14.turtle.begin_fill(),turtle.end_fill():开始，结束填充颜色
+14.turtle.hideturtle(),turtle.showturtle():隐藏或者显示turtle画笔
+
+15.turtle.stamp():复制当前图形
+
+### 色彩填充：
+16.turtle.fillcolor(color):绘制出的图形填充颜色
+
+17.turtle.begin_fill(),turtle.end_fill():开始，结束填充颜色
 
 ### 控制命令：
-15:
+18.turtle.clear():清空turtle的绘图，但turtle的位置和状态不变
+
+19.turtle.home():turtle回到原点，方向朝右
+
+20.turtle.reset():清空窗口并重置turtle为起始状态
+
+21.turtle.undo():撤销上一个turtle动作
+
 ## math module
 
 1.math.acos(x):弧度x的反余弦
