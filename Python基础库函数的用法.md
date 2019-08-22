@@ -1,18 +1,46 @@
-### random module
+## random module
 
-1. randint（x,y）：随机取整函数，x,y均可取
+1. randint(x,y)：随机取整函数，x,y均可取
 
 2. randrange(x,y,z)：随机取数，x,y均可取，z为步长，可省略
 
-3. choice（seq）：seq是列表，元组，字符串，返回随机项
+3. choice(seq)：seq是列表，元组，字符串，返回随机项
 
-4. shuffle（list）：随机打乱列表里的元素值，无返回值
+4. shuffle(list)：随机打乱列表里的元素值，无返回值
 
-5. random（）*x：返回0到x之间的随机浮点数,*x省略的话返回0到1之间的浮点数
+5. random()*x：返回0到x之间的随机浮点数,*x省略的话返回0到1之间的浮点数
 
-6. uniform（x，y）：返回x到y之间一个随机的浮点数
+6. uniform(x,y)：返回x到y之间一个随机的浮点数
 
-7. sample（list，number）：在list中返回number个数量
+7. sample(list,number)：在list中返回number个数量
+
+## turtle module
+
+### 初始化：
+1.turtle.setup(width,height,startx,starty)：设置窗体的大小和位置，若无后面两个参数，默认在桌面的中心
+
+### 行进：
+2.turtle.goto(x,y):（绝对坐标）指从当前点指向括号内的坐标
+
+3.turtle.fd(s):（相对坐标）指沿着海龟的正方向前进s的距离
+
+4.turtle.bk(s):（相对坐标）指沿着海龟的反方向前进s的距离
+
+### 旋转：
+5.turtle.circle(r,angle):（相对坐标）指沿着海龟左侧r处某点以r为半径逆时针旋转angle度
+
+6.turtle.seth(angle):（绝对度数）逆时针改变海龟的正方向
+
+7.turtle.left(angle),turtle.right(angle):（相对度数，海龟度数），向海龟的left或者right旋转angle度
+
+### 画笔控制：
+8.turtle.penup():将画笔抬起，行进不留痕迹
+
+9.turtle.pendown():将画笔落下，行进留下痕迹
+
+10.turtle.pensize(width):定义或改变画笔宽度
+
+11.turtle.pencolor(color):color可以是颜色字符串“color”，也可以是rgb/RGB色彩体系
 
 ### math module
 
