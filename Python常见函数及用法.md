@@ -18,7 +18,7 @@
 
 8.bin(i):返回整数i的二进制表示的字符串
 
-9.hex（i）：返回i的十六进制表示的字符串
+9.hex(i)：返回i的十六进制表示的字符串
 
 10.int(x):将对象x转换为整数，失败返回异常，浮点数截去小数部分
 
@@ -26,7 +26,7 @@
 
 12.int(s,base)：将字符串转化为整数，字符串为base类型的数，失败时产生异常。如果给定了基参数，那么应该为2到36号
 
-13.conjugate（）方法用于改变虚数部分的符号。
+13.x.conjugate():方法用于改变x虚数部分的符号。
 
 ### 字符串操作
 
@@ -80,11 +80,11 @@
 
 24. str.partition(ch)：返回包含三个字符串的元组（str在ch的最左边之前的部分，ch,str在ch之后的部分，如果ch不在str中则返回s和两个空字符串）
 
-25. str.isalpha（）:若str均为字母构成则返回True
+25. str.isalpha():若str均为字母构成则返回True
 
-26. str.isdigit（）:若str均为字母构成则返回True
+26. str.isdigit():若str均为字母构成则返回True
 
-27. str.isspace（）:若str非空且均为空格构成则返回True
+27. str.isspace():若str非空且均为空格构成则返回True
 
 28. str.isprintable()：如果str非空，其中每个字符都是可打印的，不包括换行，就返回true
 
