@@ -1,3 +1,5 @@
+# Python基础
+
 ### 数据操作
 
 1.x//y :用x除以y，舍弃小数部分得到整数
@@ -6,13 +8,13 @@
 
 3.-x：对x取负数
 
-4.abs（x）：返回x的绝对值
+4.abs(x)：返回x的绝对值
 
 5.divmod(x,y):二元组的方式返回x除以y所得的商和余数
 
-6.pow（x，y，z）：等同于（x**y）%z
+6.pow(x,y,z)：等同于（x**y）%z
 
-7.round（x，n）：将浮点数x四舍五入到n位小数
+7.round(x,n)：将浮点数x四舍五入到n位小数
 
 8.bin(i):返回整数i的二进制表示的字符串
 
@@ -20,11 +22,11 @@
 
 10.int(x):将对象x转换为整数，失败返回异常，浮点数截去小数部分
 
-11.oct（i）：返回i的八进制标识的字符串
+11.oct(i)：返回i的八进制标识的字符串
 
-12.int（s，base）：将字符串转化为整数，字符串为base类型的数，失败时产生异常。如果给定了基参数，那么应该为2到36号
+12.int(s,base)：将字符串转化为整数，字符串为base类型的数，失败时产生异常。如果给定了基参数，那么应该为2到36号
 
-13.conjugate（）方法用于改变虚数部分的符号。例如：z.conjugate()->-89.5-2.125j
+13.conjugate（）方法用于改变虚数部分的符号。
 
 ### 字符串操作
 
@@ -32,7 +34,7 @@
 
 1. 字符串连接:使用+实现
 
-2. 输出重复字符串：print("str" * 10)
+2. 重复输出字符串：print("str" * 10)
 
 3. str.split(ch,num)：切割字符串,返回一个列表，ch为切割字符，num为切割为几部分
 
@@ -40,8 +42,7 @@
 
 5. rfind()：查找字符串元素第一次出现的位置，返回右起第一个的下表，如没有返回-1
 
-6. str.index(str, beg=0, end=len(string))：查看元素下标，如没有
-抛出异常
+6. str.index(str, beg=0, end=len(string))：查看元素下标，如没有抛出异常
 
 7. rindex()：从右侧查找索引
 
@@ -99,7 +100,7 @@
 
 5. l.insert(i,x):在索引位置int i处将数据项x插入列表l
 
-6. l.pop():返回并移除list l最右边的数据项
+6. l.pop():返回并移除list最右边的数据项
 
 7. l.pop(i):返回并移除索引位置i处的数据项
 
@@ -107,8 +108,7 @@
 
 9. l.reverse():对列表l进行反转
 
-10. l.sort(...):对列表进行排序，与内置sorted（）函数一样 
-    list.sort(seq)/sorted(seq),加reverse=True为降序
+10. l.sort():对列表进行排序，与sorted函数相似 ，加reverse=True为降序
 
 ### 集合方法
 
@@ -124,33 +124,33 @@
 
 6. s.discard(x):如果数据x在集合s中就删除该数据项
 
-7. s.intersection(t):(s&t)返回一个新集合，包含同时在t中也在s中的数据项
+7. s.intersection(t):返回一个新集合，包含同时在t中也在s中的数据项
 
-8. s.intersection_update(t):(s&=t)集合s包含自身与集合t的交集
+8. s.intersection_update(t):集合s包含自身与集合t的交集
 
 9. s.isdisjoint(t):如果s中没有和t中相同的项就返回true
 
-10. s.issubset(t):(s<=t)如果集合s是t集合的真子集，就返回true
+10. s.issubset(t):如果集合s是t集合的真子集，就返回true
 
-11. s.issuperset(t):(s>=t)如果集合t是集合s的真子集就返回true
+11. s.issuperset(t):如果集合t是集合s的真子集就返回true
 
 12. s.pop():返回并移除集合s中的一个随机项，如果s时空机就产生KeyError异常
 
 13. s.remove(x):从集合s中移除数据项x，如果s中不包含x就产生KeyError
 
-14. s.symmetric_difference(t):(s^t)返回一个新集合，包含s和t中的每个数据项，但不包含同时在s和t中的数据项
+14. s.symmetric_difference(t):返回一个新集合，包含s和t中的每个数据项，但不包含同时在s和t中的数据项
 
-15. s.symmetric_difference_update(t):(s^=t)使得集合s只包含自身和集合t的对称差
+15. s.symmetric_difference_update(t):使得集合s只包含自身和集合t的对称差
 
-16. s.union(t):(s|t)返回一个新集合，其中包含集合s所有数据项以及在t中而不在s中的数据项
+16. s.union(t):返回一个新集合，其中包含集合s所有数据项以及在t中而不在s中的数据项
 
-17. s.update(t):(s|=t)将集合t中，每个，s中不包含的数据项添加到集合s中
+17. s.update(t):将集合t中，每个，s中不包含的数据项添加到集合s中
 
 ### 字典方法
 
 1. d.clear():移除dict中所有的项
 
-2. d.copy()：返回dict d的浅拷贝
+2. d.copy():返回dict d的浅拷贝
 
 3. d.fromkeys(s,v):返回一个dict，该字典的键为序列s中的项，值为
 None或v(函数语句包含v)
