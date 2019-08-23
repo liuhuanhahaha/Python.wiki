@@ -1,18 +1,22 @@
 ## random module
 
-1. randint(x,y)：随机取整函数，x,y均可取
+1. random.seed(a=None):初始化给定的随机数种子，若a为空一般使用系统时间做种子
 
-2. randrange(x,y,z)：随机取数，x,y均可取，z为步长，可省略
+2. random.randint(x,y)：随机取整函数，x,y均可取
 
-3. choice(seq)：seq是列表，元组，字符串，返回随机项
+3. random.randrange(x,y,z)：随机取数，x,y均可取，z为步长，可省略
 
-4. shuffle(list)：随机打乱列表里的元素值，无返回值
+4. random.choice(seq)：seq是列表，元组，字符串，返回随机项
 
-5. random()*x：返回0到x之间的随机浮点数,*x省略的话返回0到1之间的浮点数
+5. random.shuffle(list)：随机打乱列表里的元素值，无返回值
 
-6. uniform(x,y)：返回x到y之间一个随机的浮点数
+6. random.random()*x：返回0到x之间的随机浮点数,*x省略的话返回0到1之间的浮点数
 
-7. sample(list,number)：在list中返回number个数量
+7. random.uniform(x,y)：返回x到y之间一个随机的浮点数
+
+8. random.sample(list,number)：在list中返回number个数量
+
+9. random.getrandbits(k):生成一个k比特长的随机数
 
 ## turtle module
 
@@ -64,6 +68,24 @@
 
 21.turtle.undo():撤销上一个turtle动作
 
+## time module
+
+1.time.time():获取当前时间戳，即计算机内部的时间值，是一个浮点数
+
+2.time.ctime():获取当前时间，并返回易读的字符串
+
+3.time.gmtime():获取当前时间，表示为计算机的可处理的时间格式，即struct_time格式
+
+4.time.perf_counter():返回一个CPU级别的精确时间计数值，单位为秒，一般有个start，end取差值才有意义
+
+5.time.sleep(s):产生s秒的休眠时间，s可以是浮点数
+
+6.time.strftime(tpl,ts):tpl是格式化模板字符串，ts是计算机内部时间变量，若没有ts则默认获取当前时间
+
+7.time.strptime(ts,tpl):根据时间字符串以及格式化输出，转化成结构体
+
+*注：关于格式化模板字符串及其含义：%a->星期的简写，如Mon;%A->星期的全称，如Monday;%b->月份的简写，如Jan;%B->月份的全称，如January;%c->日期时间的字符串表示,如00/02/29 23:23:23;%d->日在这个月中的第几天;%f->微秒;%H->小时，24小时制;%I->小时，十二小时制;%j->日在年中是第几天；%m->月份，数字;%M->分钟;%p->AM或者PM;%S->秒,[00,61];%U->周在这一年中是第几周,星期天作为第一天;%w->这一天在这一周内是第几天，星期天取0，依次类推;%W->周在这一年中是第几周,星期一作为第一天;%x->日期字符串，如00/02/29;%X->时间字符串，如23:23:23;%y->两个数字表示的年份;%Y->四个数字表示的年份;%z->与UTC时间的间隔，如果是本地时间，则返回空字符串;%Z->时区名称，如果是本地时间，返回空字符串。
+
 ## math module
 
 1.math.acos(x):弧度x的反余弦
@@ -88,7 +110,7 @@
 
 11.math.cosh(x):弧度x的余弦值（角度）
 
-12.math.degree(r):浮点数r从弧度转化为度数
+12.math.degrees(r):浮点数r从弧度转化为度数
 
 13.math.e:常数e
 
@@ -108,7 +130,7 @@
 
 20.math.fsum(x):对迭代序列x中的值进行求和
 
-21.math.hypoot(x,y):返回根号下x平方加上y的平方
+21.math.hypot(x,y):返回根号下x平方加上y的平方
 
 22.math.isinf(x):如果x是正无穷大或负无穷大，则返回True,否则返回False
 
@@ -130,4 +152,4 @@
 
 31.math.sqrt(x):返回x的平方根
 
-32.math.trync(x):返回x的整数部分   
+32.math.trunc(x):返回x的整数部分   
