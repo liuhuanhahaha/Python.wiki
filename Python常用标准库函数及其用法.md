@@ -184,6 +184,18 @@
 
 13. os.path.getsize(path):返回path对应文件的大小，以字节为单位
 
-### os库的进程管理：
+### os module的进程管理：
 
 14. os.system(path):system函数可以将字符串转化成命令在服务器上运行；其原理是每一条system函数执行时，其会创建一个子进程在系统上执行命令行，子进程的执行结果无法影响主进程；
+
+### os module的环境参数：
+
+15. os.chdir(path):修改当前程序操作的路径
+
+16. os.getcwd():返回程序当前路径
+
+17. os.getlogin():获得当前系统登录用户名称
+
+18. os.cpu_count():获得当前系统的CPU数量
+
+ 
