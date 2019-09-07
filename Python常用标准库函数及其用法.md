@@ -153,3 +153,37 @@
 31.math.sqrt(x):返回x的平方根
 
 32.math.trunc(x):返回x的整数部分   
+
+## os module:
+
+### os module的路径操作：
+
+1. os.path.abspath("file_name"):返回file的绝对路径
+
+2. os.path.norpath(path)：归一化path的表示形式，统一用\\分隔
+
+3. os.path.relpath(path):返回当前程序与文件之间的相对路径
+
+4. os.path.dirname(path):返回path的目录名称
+
+5. os.path.basename(path):返回path最后文件的名称
+
+6. os.path.join(path,*paths):组合path与paths，返回一个路径字符串
+
+7. os.path.exists(path):判断path对应文件或目录是否存在，返回True或者False
+
+8. os.path.isfile(path):判断path所对应的是否为已存在的文件，返回True或者False
+
+9. os.path.isdir(path):判断path所对应的是否为已存在的目录，返回True或者False
+
+10. os.path.getatime(path):返回path对应文件或者目录上一次被访问的时间
+
+11. os.path.getmtime(path):返回path对应文件或者目录最近一次被修改的时间
+
+12. os.path.getctime(path):返回path对应文件或者目录的创建时间
+
+13. os.path.getsize(path):返回path对应文件的大小，以字节为单位
+
+### os库的进程管理：
+
+14. os.system(path):system函数可以将字符串转化成命令在服务器上运行；其原理是每一条system函数执行时，其会创建一个子进程在系统上执行命令行，子进程的执行结果无法影响主进程；
