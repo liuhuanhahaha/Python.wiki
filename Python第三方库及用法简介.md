@@ -67,10 +67,16 @@ print(a.ndim) # >>>2
 
 print(a.nbytes) # >>>200
 
-4. a = np.arange(0, 100, 10)
+4.where 函数:
+
+a = np.arange(0, 100, 10)
+
 b = np.where(a < 50) 
+
 c = np.where(a >= 50)[0]
+
 print(b)  >>>(array([0, 1, 2, 3, 4]),)
+
 print(c)  >>>[5 6 7 8 9]
 
 ### Pandas
