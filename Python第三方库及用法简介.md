@@ -79,6 +79,76 @@ print(b)  >>>(array([0, 1, 2, 3, 4]),)
 
 print(c)  >>>[5 6 7 8 9]
 
+np.where(condition,array1,array2):根据condition选取array1或者array2，返回一个新的array.
+
+5.矩阵函数:
+
+np.diag(array):以一维数组的形式返回方阵的对角线元素
+
+np.diag([x,y,...]):将一维数组转化为方阵（非对角线元素为0）
+
+np.dot(array1,array2):两个矩阵内积
+
+np.trace(array):计算对角线元素的和
+
+6.排序函数:
+
+np.sort(array):排序，返回副本
+
+np.unique(array):返回array中的元素，排除重复元素后并进行排序
+
+np.interesect1d(a1,a2):返回两者的交集并排序
+
+np.union1d(a1,a2):返回两者的并集并排序
+
+np.setdiff1d(a1,a2):返回两者的差
+
+np.setxor1d(a1,a2):返回两者的对称差
+
+7.一元计算函数：# 若不是对array的运算，则对array中的每一个元素进行运算
+
+np.abs():计算绝对值;   np.fabs():计算绝对值;   np.mean():求平均值;   np.sqrt():计算每个元素的0.5次方;   np.square():计算x的二次方;   np.exp():计算e的x次方;   np.sign:计算正负号(1:正,0:0;-1:负);   np.ceil():计算大于等于该值的最小整数;   np.floor():计算小于等于该值的最大整数;   np.rint():四舍五入;   np.modf():将数组的整数部分和小数部分分别返回;  
+
+8.多元计算函数:
+
+np.add(ndarray, ndarray):相加
+
+np.subtract(ndarray, ndarray):相减
+
+np.multiply(ndarray, ndarray):乘法
+
+np.divide(ndarray, ndarray):除法
+
+np.floor_divide(ndarray, ndarray):除法取整舍弃余数
+
+np.power(ndarray, ndarray):幂运算
+
+np.mod(ndarray, ndarray):求模
+
+np.maximum(ndarray, ndarray):求最大值
+
+np.fmax(ndarray, ndarray):求最大值（忽略NaN）
+
+np.minimun(ndarray, ndarray):求最小值
+
+np.fmin(ndarray, ndarray):求最小值（忽略NaN）
+
+np.greater(ndarray, ndarray):大于
+
+np.greater_equal(ndarray, ndarray):大于等于
+
+np.less(ndarray, ndarray):小于
+
+np.less_equal(ndarray, ndarray):小于等于
+
+np.equal(ndarray, ndarray):等于
+
+np.not_equal(ndarray, ndarray):不等于
+
+np.logical_and/or/not:逻辑与或非
+
+9.
+
 ### Pandas
 
 ### SciPy
