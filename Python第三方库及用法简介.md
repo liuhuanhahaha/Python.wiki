@@ -147,7 +147,11 @@ np.not_equal(ndarray, ndarray):不等于
 
 np.logical_and/or/not:逻辑与或非
 
-9.
+9.计算函数：
+
+a.mean():求平均值;   a.sum():求和;   a.cumsum():累加;      a.cumprod():累乘;   a.std():方差;   a.var():标准差;   a.max():最大值;   a.min():最小值;   a.argmax():最大值索引;   a.argmin():最小值索引;   a.any():是否至少有一个True;   a.all():是否全部为True;
+
+10.
 
 ### Pandas
 
