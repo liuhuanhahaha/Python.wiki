@@ -27,3 +27,15 @@
 |object|O|Python对象类型|
 |string_|S|固定长度的字符串类型，例如创建一个长度为10的字符串，应使用S10|
 |unicode_|U|固定长度的Unicode类型，如U10|
+
+## 一元ufunc
+|函数|说明|
+|:--------|:-------------|
+|abs,fabs||
+|sqrt||
+|square||
+|exp||
+|log,log10,log2,log1p||
+|sign||
+|ceil||
+|||
