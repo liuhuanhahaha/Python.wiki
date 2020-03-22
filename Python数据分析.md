@@ -31,11 +31,31 @@
 ## 一元ufunc
 |函数|说明|
 |:--------|:-------------|
-|abs,fabs||
-|sqrt||
-|square||
-|exp||
-|log,log10,log2,log1p||
-|sign||
-|ceil||
-|||
+|abs,fabs|计算整数，浮点数或复数的绝对值，对于复数绝对值，可以使用更快的fabs|
+|sqrt|计算各元素的平方根|
+|square|计算各元素的平方|
+|exp|计算各元素的指数e的x方|
+|log,log10,log2,log1p|分别为底数为e，底数为10，底数为2的log，log(1+x)|
+|sign|计算各元素的正负号：1,0，-1|
+|ceil|计算各元素的ceiling值，即大于等于该值的最小整数|
+|floor|计算各元素的floor值，即小于等于改制的最大整数|
+|rint|将各元素的值四舍五入到最接近的整数，保留dtype|
+|modf|将数组的小数和整数部分以两个独立数组的形式返回|
+|isnan|返回一个表示哪些值是NaN的布尔型数组|
+|isfinite,isinf|分别返回一个表示哪些元素是有穷的，或者哪些元素是无穷的的布尔型数组|
+|cos,cosh,sin,sinh,tan,tanh|三角函数|
+|arccos,arccosh,arcsin,arcsinh,arctan,arctanh|反三角函数|
+|logical_not|计算各元素not x的真值，相当于-arr|
+
+##  二元ufunc
+|add|将数组中对应的元素相加|
+|subtract|从第一个数组中减去第二个数组中的元素|
+|multiply|数组元素相乘|
+|divide,floor_divide|出发或向下圆整除法（丢弃余数）|
+|power|对第一个数组中的元素A，根据第二个数组中的相应元素B,计算A的B次方|
+|maximum,fmax|元素级最大值的计算，fmax将忽略NaN|
+|minimum,fmin|与上相反|
+|mod|元素级的求模计算|
+|copysign|将第二个数组中的值的符号复制给第一个数组中的值|
+|greater,greater_equal,equal,not_equal,less,less_equal|执行元素级的比较运算、最终产生布尔型数组|
+|logical_and,logical_or,logical_xor|元素级的真值逻辑运算，与或非|
