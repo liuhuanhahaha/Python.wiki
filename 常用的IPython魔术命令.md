@@ -1,2 +1,5 @@
-%quickref \t 显示IPython的快速参考\n
-%magic \t 显示所有魔术命令的详细文档\n
+魔术命令|说明
+
+%quickref|显示IPython的快速参考
+
+%magic|显示所有魔术命令的详细文档
