@@ -24,3 +24,6 @@
 |float128|f16|扩展精度浮点数|
 |complex64,complex128,complex256|c8,c16,c32|分别用两个32位、64位或128位浮点数表示的复数|
 |bool|?|存储True和False值的不二类型|
+|object|O|Python对象类型|
+|string_|S|固定长度的字符串类型，例如创建一个长度为10的字符串，应使用S10|
+|unicode_|U|固定长度的Unicode类型，如U10|
