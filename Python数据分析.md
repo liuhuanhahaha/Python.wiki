@@ -118,11 +118,12 @@
 ## 两种数据结构
 |数据结构|说明|
 |:--------|:-------------|
-|Series|Series是一种类似于一维数组的对象，它有一组数据以及一组与之相关的数据标签（索引）组成|
-|DataFrame|DataFrame是一种表格型的数据结构，它含有一组有序的列，每列可以是不同的值类型|
+|Series|Series是一种类似于一维数组的对象，它有一组数据以及一组与之相关的数据标签（索引）组成（使用pd.Series()构造）|
+|DataFrame|DataFrame是一种表格型的数据结构，它含有一组有序的列，每列可以是不同的值类型（使用pd.DataFrame()构造）|
 
 ## 导入导出数据
 |函数|说明|
+|:--------|:-------------|
 |pd.read_csv(filename)|从CSV文件导入数据|
 |pd.read_table(filename)|从限定分隔符的文本文件导入数据|
 |pd.read_excel(filename)|从Excel文件导入数据|
@@ -137,7 +138,7 @@
 |df.to_json(filename)|以Json格式导出数据到文本文件|
 
 ## df查看数据
-####（此处df是DataFrame的缩写）
+### （此处df是DataFrame的缩写）
 |方法|说明|
 |:--------|:-------------|
 |df.head(n)/ df.tail(n)|查看DataFrame的n行头部数据/尾部数据|
@@ -146,5 +147,30 @@
 |df.index/df.columns|显示索引与列名|
 |df.dtypes|显示各列的数据类型|
 |df.describe()|查看数据的统计摘要|
+
+## index的属性和方法
+|方法|说明|
+|:--------|:-------------|
+|append|连接另一个index对象，产生一个新的index|
+|diff|计算差集，并且得到一个index|
+|intersection|计算交集|
+|union|计算并集|
+|isin|计算一个指示各值是否都包含在参数集合中的布尔型数组|
+|delete|删除索引i处的元素，并得到新的index|
+|drop|删除传入的值，并得到新的index|
+|insert|将元素插入到索引i处，并得到新的index|
+|is_monotonic|当各元素均大于等于前一个元素的时候，返回true|
+|is_unique|当index没有重复值的时候。返回true|
+|unique|计算index中唯一值的数组|
+
+## df选取数据
+### 可以按位置，列名，索引，切片选取数据，以下是较为常用的
+|方法|说明|
+|:--------|:-------------|
+|df.loc[label]|label是选择的标签，可以返回series和DataFrame|
+|df.iloc[num]|num是数字，可以是切片，可以返回series和DataFrame|
+|df.at[label,label]|快速访问标量|
+|df.iat[num,num]|快速访问标量|
+
 
 
