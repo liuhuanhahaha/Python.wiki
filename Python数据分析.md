@@ -114,3 +114,37 @@
 |gamma|产生gamma分布的样本值|
 |uniform|产生在[0,1)中均匀分布的样本值|
 
+# pandas
+## 两种数据结构
+|数据结构|说明|
+|:--------|:-------------|
+|Series|Series是一种类似于一维数组的对象，它有一组数据以及一组与之相关的数据标签（索引）组成|
+|DataFrame|DataFrame是一种表格型的数据结构，它含有一组有序的列，每列可以是不同的值类型|
+
+## 导入导出数据
+|函数|说明|
+|pd.read_csv(filename)|从CSV文件导入数据|
+|pd.read_table(filename)|从限定分隔符的文本文件导入数据|
+|pd.read_excel(filename)|从Excel文件导入数据|
+|pd.read_sql(query, connection_object)|从SQL表/库导入数据|
+|pd.read_json(json_string)|从JSON格式的字符串导入数据|
+|pd.read_html(url)|解析URL、字符串或者HTML文件，抽取其中的tables表格|
+|pd.read_clipboard()|从你的粘贴板获取内容，并传给read_table()|
+|pd.DataFrame(dict)|从字典对象导入数据，Key是列名，Value是数据|
+|df.to_csv(filename)|导出数据到CSV文件|
+|df.to_excel(filename)|导出数据到Excel文件|
+|df.to_sql(table_name, connection_object)|导出数据到SQL表|
+|df.to_json(filename)|以Json格式导出数据到文本文件|
+
+## df查看数据
+####（此处df是DataFrame的缩写）
+|方法|说明|
+|:--------|:-------------|
+|df.head(n)/ df.tail(n)|查看DataFrame的n行头部数据/尾部数据|
+|df.shape()|查看行数和列数|
+|df.info()|查看索引，数据类型和内存信息|
+|df.index/df.columns|显示索引与列名|
+|df.dtypes|显示各列的数据类型|
+|df.describe()|查看数据的统计摘要|
+
+
