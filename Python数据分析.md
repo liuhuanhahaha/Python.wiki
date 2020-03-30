@@ -171,6 +171,7 @@
 |df.iloc[num]|num是数字，可以是切片，可以返回series和DataFrame|
 |df.at[label,label]|快速访问标量|
 |df.iat[num,num]|快速访问标量|
+|df.select_dtypes(include=['number','bool'],exclude=['unsignedinteger'])|按数据类型选择列|
 
 ## 数据操作
 |方法|说明|
@@ -189,12 +190,38 @@
 |df.append(df1)|将df1中的行添加到df的尾部|
 |pd.concat([df,df1,df2,...],axis=0/1)|连接|
 |df.join(df1)|连接|
-|df.mean()|返回所有列的均值|
-|df.corr()|返回列与列之间的相关系数|
-|df.count()|返回每一列中的非空值的个数|
-|df.max()|返回每一列的最大值|
-|df.min()|返回每一列的最小值|
-|df.median()|返回每一列的中位数|
-|df.std()|返回每一列的标准差|
 
+## 统计
+|函数|作用|
+|:-----|:----|
+|df.count()|统计非空值数量|
+|df.sum()|汇总值|
+|df.abs()|绝对值|
+|df.mode()|众数|
+|df.prod()|乘积|
+|df.mean()|均值|
+|df.corr()|相关系数|
+|df.max()|最大值|
+|df.min()|最小值|
+|df.median()|中位数|
+|df.std()|标准差|
+|df.var()|无偏方差|
+|df.sem()|平均值的标准误差|
+|df.skew()|样本偏度|
+|df.kurt()|样本峰度|
+|df.quantile()|样本分位数|
+|df.cumsum()|累加|
+|df.cumprod()|累乘|
+|df.cummax()|累积最大值|
+|df.cummin()|累积最小值|
+
+## 比较操作
+|缩写|英文|中文|
+|:-----|:-----|:----|
+|eq|equal to|等于|
+|ne|not equal to|不等于|
+|lt|less than|小于|
+|gt|greater than|大于|
+|le|less than or equal to|小于等于|
+|ge|greater than or equal to|大于等于|
 
