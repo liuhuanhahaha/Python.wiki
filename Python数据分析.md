@@ -172,5 +172,29 @@
 |df.at[label,label]|快速访问标量|
 |df.iat[num,num]|快速访问标量|
 
+## 数据操作
+|方法|说明|
+|:--------|:-------------|
+|df.columns=[]|对所有列重命名|
+|df.isnull()/df.notnull()|检查DataFrame对象中的空值、非空值，返回一个boolean数组|
+|df.dropna(axis=0/1)|删除所有包含空值的行/列|
+|df.fillna(i)|用i替换DataFrame的空值|
+|s.astype(float)|将series中的数据类型更改为float类型|
+|s.replace(a,b)|用b代替所有a的值|
+|df.rename(columns={'old_name','new_name'})|选择性更改列名|
+|df[df>n]|返回df中大于n的值|
+|df.sort_values('column_name',ascending='True'/'False')|按照某列升序或降序排列数据|
+|df.groupby('column_name')|按照某列进行分类,一般与计算函数连用，比如sum()|
+|df.apply(np.sum,axis=0/1)|对每列或者每行进行sum(sum可以替换成别的函数或者操作)|
+|df.append(df1)|将df1中的行添加到df的尾部|
+|pd.concat([df,df1,df2,...],axis=0/1)|连接|
+|df.join(df1)|连接|
+|df.mean()|返回所有列的均值|
+|df.corr()|返回列与列之间的相关系数|
+|df.count()|返回每一列中的非空值的个数|
+|df.max()|返回每一列的最大值|
+|df.min()|返回每一列的最小值|
+|df.median()|返回每一列的中位数|
+|df.std()|返回每一列的标准差|
 
 
