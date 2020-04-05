@@ -225,3 +225,42 @@
 |le|less than or equal to|小于等于|
 |ge|greater than or equal to|大于等于|
 
+## import matplotlib.pyplot as plt
+|类型|常用的|符号|
+|:----|:---|:---|
+|linestyle：线形|直线|'-'|
+||虚线|'--'|
+||点线|':'|
+||点划线|'-.'|
+||星号|'*'|
+|linestyle:散点形|点|'.'|
+||方形|'s'|
+||圆形|'o'|
+||三角形|'^'|
+|颜色|rgb表示方法/16进制/英文单词/首字母（注意b是blue，k是black）|
+
+
+
+|函数|作用|
+|:------|:-------|
+|plt.vlines/hlines(x/y,ymin,ymax)|绘制水平线/垂直线|
+|plt.plot(x,y,linestyle='',linewidth='',color='',alpha=''，label='')|结合第一个表，alpha是透明值，浮点数类型|
+|plt.xlim/ylim(min,max)|设置x轴和y轴的范围|
+|plt.xticks/yticks(list,text_list)|设置坐标轴的刻度，text_list是标签文本序列，可选|
+|axis=ax.spines['left/right/bottom/top']|获取坐标轴|
+|axis.set_position(('data',val))|设置坐标轴位置，比如val=0时就是将坐标轴的位置移动到0|
+|axis.set_color()|设置坐标轴的颜色|
+|plt.legend(loc='')|设置plot的label的显示位置，默认best，可以‘upper right’,'lower left','lower center','center left','center'等|
+|plt.title("****)|设置图的标题|
+|plt.xlabel("x")|设置x轴的名称|
+|plt.ylabel("y")|设置y轴的名称|
+|plt.grid(linestyle="")|设置网格线，参数可以不写|
+|mp.tick_params(labelsize=8)|设置刻度字体大小|
+|plt.annotate("备注内容", xycoords="data", xy=(x,y), textcoords='offset points', xytext=(x, y), fontsize=14, arrowprops=dict(arrowstyle='', connectionstyle=''))|添加注释，参数：第一个参数，就是备注的内容，支持LaTax语法
+xycoords='data'：参照类型 一般为'data' (以数据的值作为移动参照值)
+textcoords='offset points'：表示对于标注位置的描述（offset points表示参照点的偏移坐标系）
+xytext=(+30, -30)  xy 偏差值，即标注位置是 xy 位置向右移动 30，向下移动30；
+fontsize：字体大小
+arrowprops 是对图中箭头类型和箭头弧度的设置，需要用 dict 形式传入。
+arrowstyle='', #定义箭头样式
+connectionstyle=''	#定义连接线的样式|
