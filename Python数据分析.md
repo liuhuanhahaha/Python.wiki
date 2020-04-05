@@ -226,6 +226,8 @@
 |ge|greater than or equal to|大于等于|
 
 ## import matplotlib.pyplot as plt
+
+### 一些常用的符号
 |类型|常用的|符号|
 |:----|:---|:---|
 |linestyle：线形|直线|'-'|
@@ -240,7 +242,7 @@
 |颜色|rgb表示方法/16进制/英文单词/首字母（注意b是blue，k是black）|
 
 
-
+### 基础的函数
 |函数|作用|
 |:------|:-------|
 |plt.vlines/hlines(x/y,ymin,ymax)|绘制水平线/垂直线|
@@ -256,11 +258,17 @@
 |plt.ylabel("y")|设置y轴的名称|
 |plt.grid(linestyle="")|设置网格线，参数可以不写|
 |mp.tick_params(labelsize=8)|设置刻度字体大小|
-|plt.annotate("备注内容", xycoords="data", xy=(x,y), textcoords='offset points', xytext=(x, y), fontsize=14, arrowprops=dict(arrowstyle='', connectionstyle=''))|添加注释，参数：第一个参数，就是备注的内容，支持LaTax语法
-xycoords='data'：参照类型 一般为'data' (以数据的值作为移动参照值)
-textcoords='offset points'：表示对于标注位置的描述（offset points表示参照点的偏移坐标系）
-xytext=(+30, -30)  xy 偏差值，即标注位置是 xy 位置向右移动 30，向下移动30；
-fontsize：字体大小
-arrowprops 是对图中箭头类型和箭头弧度的设置，需要用 dict 形式传入。
-arrowstyle='', #定义箭头样式
-connectionstyle=''	#定义连接线的样式|
+|plt.annotate("备注内容", xycoords="data", xy=(x,y), textcoords='offset points', xytext=(x, y), fontsize=14, arrowprops=dict(arrowstyle='', connectionstyle=''))|添加注释，其中xycoords：参照类型 一般为'data' (以数据的值作为移动参照值)；textcoords：表示对于标注位置的描述（offset points表示参照点的偏移坐标系）；xytext：xy 偏差值，即标注位置是 xy 位置向右移动 30，向下移动30；fontsize：字体大小；arrowprops 是对图中箭头类型和箭头弧度的设置，需要用 dict 形式传入：其中arrowstyle='', #定义箭头样式；connectionstyle=''	#定义连接线的样式|
+|plt.text(x,y,"内容", ha="",va="", size, alpha)|添加注释|
+|plt.figure("窗口名", figsize=(4,3)，facecolor="")|新建窗口|
+
+
+## 常用的图形实例
+|图形|函数|说明|
+|:-----|:-----|
+|线形图|plt.plot(x,y,'')|''里面可以是g--就是绿色的虚线|
+|散点图|plt.scatter(x,y,s=100,c='')|s是size，c是color|
+|饼状图|plt.pie(values, spaces, labels, colors, autopct='%d%%', shadow=True, startangle=90, radius=1)|spaces是扇形之间的间距列表，labels是标签列表，colors是颜色列表，autopct是标签所占比列格式，shadow是否显示阴影，startangle是逆时针绘制的起始角|
+|柱状图|plt.bar(x, y, width, color="", label="", alpha=0.2)||
+|直方图|plt.hist(data,bins,labels)|bins用来指定直方图的边界|
+|等高线图|cntr = plt.contour(x, y, z, 8, colors='black', linewidths=0.5)|8表示绘制成8部分|
