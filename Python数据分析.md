@@ -265,7 +265,7 @@
 
 ## 常用的图形实例
 |图形|函数|说明|
-|:-----|:-----|
+|:-----|:-----|:---|
 |线形图|plt.plot(x,y,'')|''里面可以是g--就是绿色的虚线|
 |散点图|plt.scatter(x,y,s=100,c='')|s是size，c是color|
 |饼状图|plt.pie(values, spaces, labels, colors, autopct='%d%%', shadow=True, startangle=90, radius=1)|spaces是扇形之间的间距列表，labels是标签列表，colors是颜色列表，autopct是标签所占比列格式，shadow是否显示阴影，startangle是逆时针绘制的起始角|
